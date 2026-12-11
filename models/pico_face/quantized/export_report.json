@@ -1,0 +1,55 @@
+{
+  "status": "completed",
+  "variant": "m3_long_cfg",
+  "target": "ethos-u85-1024",
+  "system_config": "Ethos_U85_SYS_DRAM_Mid_1024",
+  "memory_mode": "Dedicated_Sram",
+  "arena_cache_size": 393216,
+  "description": "Calibrated PT2E programs captured before Ethos-U lowering. Serialized example inputs are zeros.",
+  "default_export_manifest_sha256": "798f10c101bb6bcf799256da42bc075f1d8c20434b4f565d51c218e9333b358a",
+  "methods": {
+    "dit_step": {
+      "file": "pico_face_m3_long_cfg_dit_step_latent8x16x16_cond128_a16w8.pt2",
+      "sha256": "d6e247410a4ee0a83d68ff224c8d2761b99c1a2bde82441d85231c5cd11ccfb5",
+      "quantization": "a16w8",
+      "input_shapes": [
+        [
+          1,
+          8,
+          16,
+          16
+        ],
+        [
+          1,
+          128
+        ]
+      ],
+      "state_types": {
+        "torch.float32": 202,
+        "torch.int64": 118,
+        "torch.int32": 168,
+        "torch.int8": 118,
+        "torch.int16": 58
+      }
+    },
+    "decode": {
+      "file": "pico_face_m3_long_cfg_decode_latent8x16x16_a8w8.pt2",
+      "sha256": "64ab23db4d7225457673e6358caccda7f6127e2aa9e4eebf8c53e25686366722",
+      "quantization": "a8w8",
+      "input_shapes": [
+        [
+          1,
+          8,
+          16,
+          16
+        ]
+      ],
+      "state_types": {
+        "torch.float32": 20,
+        "torch.int64": 10,
+        "torch.int32": 20,
+        "torch.int8": 10
+      }
+    }
+  }
+}

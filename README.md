@@ -22,6 +22,7 @@ KWS+ASR references the same keyword and ASR binaries used by the standalone pres
 | `kws_asr` | [models/kws_asr](models/kws_asr/) |
 | `noise_reduction` | [models/noise_reduction](models/noise_reduction/) |
 | `object_detection` | [models/object_detection](models/object_detection/) |
+| `pico_face` | [models/pico_face](models/pico_face/) |
 | `qrcode` | [models/qrcode](models/qrcode/) |
 | `vww` | [models/vww](models/vww/) |
 
@@ -33,5 +34,6 @@ record the Vela deployment configuration and output checksum.
 
 - [Arm ML-zoo license](licenses/arm-ml-zoo.txt)
 - [Emza ModelZoo v1.0 license](licenses/emza-modelzoo-v1.0.txt)
+- [Pico Faces license](models/pico_face/default/LICENSE-pico-faces)
 
 [MLEK source and setup instructions](https://github.com/Yoru3103/ml-embedded-evaluation-kit/tree/refactor/unified-cli)

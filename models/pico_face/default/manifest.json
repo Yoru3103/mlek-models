@@ -1,0 +1,31 @@
+{
+  "upstream_commit": "0d600669b83f2daf49e1a30b9ec37027c6446030",
+  "variant": "m3_long_cfg",
+  "quantization": "a16w8",
+  "decode_quantization": "a8w8",
+  "calibration_seeds": 16,
+  "target": "ethos-u85-1024",
+  "memory_mode": "Dedicated_Sram",
+  "system_config": "Ethos_U85_SYS_DRAM_Mid_1024",
+  "cache_bytes": 393216,
+  "scratch_bytes": {
+    "decode": 524288,
+    "dit_step": 4352
+  },
+  "pte_sha256": "070d7215298021719b8d909ef9251117b38a9604f9bbf87e4c62e408ca00c4a1",
+  "params_sha256": "e63b0120432bdeb92fb4d11bc28d4e700edb4b93a902d3baa68daa7aadc7806e",
+  "cpu_ops": [
+    "quantized_decomposed::dequantize_per_tensor",
+    "quantized_decomposed::dequantize_per_tensor.out",
+    "quantized_decomposed::quantize_per_tensor",
+    "quantized_decomposed::quantize_per_tensor.out"
+  ],
+  "versions": {
+    "torch": "2.14.0+cpu",
+    "executorch": "1.5.1+cpu",
+    "torchao": "0.18.0+cpu",
+    "ethos-u-vela": "5.1.0"
+  },
+  "original_pte_sha256": "25b14f02d77f627a13ce932142107e8289fe3aec36a8c3b99241327b40321021",
+  "relocated_compile_metadata": "Vela INI path was made relative in both delegate compile_flags; executable model and delegate data are byte-identical."
+}
