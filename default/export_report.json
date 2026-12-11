@@ -63,7 +63,7 @@
   "labels_file": "labels.txt",
   "pte": {
     "Dedicated_Sram": {
-      "path": "pte_Dedicated_Sram/best.pte",
+      "path": "pte_Dedicated_Sram/qrcod_256x256_u85_1024_dedicated_384kib.pte",
       "sha256": "2f67477c5d63ccbebf5e5e3ba66c1995d2a47b0661fa19095da66f024b18b18e"
     }
   }
