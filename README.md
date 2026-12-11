@@ -1,12 +1,37 @@
 # MLEK model assets
 
-Model resources for the MLEK use cases, organized under `models/<usecase>/`.
+Quantized source models and default deployment binaries for the MLEK use cases.
+The MLEK source repository pins the model commit and the SHA-256 of each file.
 
-| Directory | Contents |
+Run `python mlek.py setup <usecase>` and then `python mlek.py build <usecase>`
+in the source checkout to use a packaged default.
+
+Each use case uses `models/<usecase>/quantized/` for compilation inputs
+and `models/<usecase>/default/` for the precompiled firmware assets and reports.
+KWS+ASR references the same keyword and ASR binaries used by the standalone presets.
+
+| Use case | Model resources |
 | --- | --- |
-| `models/qrcode/quantized/` | 256x256 INT8 PT2 and TFLite inputs for model compilation |
-| `models/qrcode/default/` | Default Ethos-U85-1024 Dedicated SRAM 384 KiB PTE, labels and export report |
+| `ad` | [models/ad](models/ad/) |
+| `asr` | [models/asr](models/asr/) |
+| `coco_detection` | [models/coco_detection](models/coco_detection/) |
+| `gesture_detection` | [models/gesture_detection](models/gesture_detection/) |
+| `img_class` | [models/img_class](models/img_class/) |
+| `inference_runner` | [models/inference_runner](models/inference_runner/) |
+| `kws` | [models/kws](models/kws/) |
+| `kws_asr` | [models/kws_asr](models/kws_asr/) |
+| `noise_reduction` | [models/noise_reduction](models/noise_reduction/) |
+| `object_detection` | [models/object_detection](models/object_detection/) |
+| `qrcode` | [models/qrcode](models/qrcode/) |
+| `vww` | [models/vww](models/vww/) |
 
-Run `python mlek.py setup qrcode` from the MLEK source checkout. The source repository pins a commit and verifies the SHA-256 of each required file.
+## Upstream sources
+
+The default Arm ML-zoo and Emza resources come from the source URLs recorded
+in their compilation reports. The reports identify the quantized input and
+record the Vela deployment configuration and output checksum.
+
+- [Arm ML-zoo license](licenses/arm-ml-zoo.txt)
+- [Emza ModelZoo v1.0 license](licenses/emza-modelzoo-v1.0.txt)
 
 [MLEK source and setup instructions](https://github.com/Yoru3103/ml-embedded-evaluation-kit/tree/refactor/unified-cli)

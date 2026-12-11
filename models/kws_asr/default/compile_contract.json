@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "configuration": {
+    "memory_mode": "Dedicated_Sram",
+    "system_config": "Ethos_U85_SYS_DRAM_Mid_1024",
+    "arena_cache_size": 262144,
+    "target": "ethos-u85-1024"
+  },
+  "model_path": "micronet_kws_medium_49x10_u85_1024_dedicated_256kib.tflite",
+  "model_sha256": "a11c01af482e01aa3a32add070e1f9e3091b49b4bce17f4f0f9cceb51dc99bef",
+  "asr_model": {
+    "path": "wav2letter_pruned_296x39_u85_1024_dedicated_256kib.tflite",
+    "sha256": "5f9a0aaf365d26aff2bc03a2875f855727a8d92ce61d82f495fbfd57b7f17b42"
+  }
+}

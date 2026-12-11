@@ -1,0 +1,32 @@
+{
+  "status": "completed",
+  "configuration": {
+    "memory_mode": "Dedicated_Sram",
+    "system_config": "Ethos_U85_SYS_DRAM_Mid_1024",
+    "arena_cache_size": 393216,
+    "target": "ethos-u85-1024"
+  },
+  "model_path": "mobilenet_v2_1p0_224x224_u85_1024_dedicated_384kib.tflite",
+  "model_sha256": "984b68aebaf1949ee25f2b27ad17b064e6e30f490d6d40eb96c9917c96eefe3d",
+  "input_shapes": [
+    [
+      1,
+      224,
+      224,
+      3
+    ]
+  ],
+  "provenance": {
+    "quantized_source": "https://github.com/ARM-software/ML-zoo/raw/e0aa361b03c738047b9147d1a50e3f2dcb13dbcb/models/image_classification/mobilenet_v2_1.0_224/tflite_int8/mobilenet_v2_1.0_224_INT8.tflite",
+    "source_sha256": "bd8d56b80557a5fca7acf14f61e5339285c02810f7d7afa714b9763fc4b86e95",
+    "license": "Apache-2.0",
+    "vela": "5.2.0+fi101.ordered",
+    "vela_flags": [
+      "--optimise=Performance",
+      "--cop-format=COP1"
+    ]
+  },
+  "quantized_sha256": [
+    "bd8d56b80557a5fca7acf14f61e5339285c02810f7d7afa714b9763fc4b86e95"
+  ]
+}
