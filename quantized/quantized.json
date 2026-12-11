@@ -1,0 +1,75 @@
+{
+  "sha256": "698a0c3ab2e59c0f2510a4249fb9577282fe50ce95f6590ef8988b535100b58c",
+  "contract": {
+    "input": {
+      "name": "images",
+      "shape": [
+        1,
+        1,
+        256,
+        256
+      ]
+    },
+    "outputs": [
+      {
+        "name": "p3_det",
+        "shape": [
+          1,
+          47,
+          32,
+          32
+        ]
+      },
+      {
+        "name": "p4_det",
+        "shape": [
+          1,
+          47,
+          16,
+          16
+        ]
+      },
+      {
+        "name": "p5_det",
+        "shape": [
+          1,
+          47,
+          8,
+          8
+        ]
+      },
+      {
+        "name": "angle",
+        "shape": [
+          1,
+          1,
+          1344
+        ]
+      }
+    ],
+    "image_size": 256,
+    "input_channels": 1,
+    "num_classes": 15,
+    "dfl_bins": 8,
+    "auxiliary_kind": "angle_logits"
+  },
+  "labels": [
+    "BARCODE",
+    "DM",
+    "HANXIN",
+    "QR",
+    "PDF",
+    "AZTEC",
+    "CODEONE",
+    "DOT",
+    "GM",
+    "MAXI",
+    "MPDF",
+    "ULTRA",
+    "UPN",
+    "class_13",
+    "class_14"
+  ],
+  "io_layout": "nhwc",
+  "preprocessing": "mlek-crop"
+}

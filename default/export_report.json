@@ -1,0 +1,70 @@
+{
+  "status": "completed",
+  "configuration": {
+    "target": "ethos-u85-1024",
+    "system_config": "Ethos_U85_SYS_DRAM_Mid_1024",
+    "memory_mode": "Dedicated_Sram",
+    "arena_cache_size": 393216,
+    "preprocessing": "mlek-crop"
+  },
+  "contract": {
+    "input": {
+      "name": "images",
+      "shape": [
+        1,
+        1,
+        256,
+        256
+      ]
+    },
+    "outputs": [
+      {
+        "name": "p3_det",
+        "shape": [
+          1,
+          47,
+          32,
+          32
+        ]
+      },
+      {
+        "name": "p4_det",
+        "shape": [
+          1,
+          47,
+          16,
+          16
+        ]
+      },
+      {
+        "name": "p5_det",
+        "shape": [
+          1,
+          47,
+          8,
+          8
+        ]
+      },
+      {
+        "name": "angle",
+        "shape": [
+          1,
+          1,
+          1344
+        ]
+      }
+    ],
+    "image_size": 256,
+    "input_channels": 1,
+    "num_classes": 15,
+    "dfl_bins": 8,
+    "auxiliary_kind": "angle_logits"
+  },
+  "labels_file": "labels.txt",
+  "pte": {
+    "Dedicated_Sram": {
+      "path": "pte_Dedicated_Sram/best.pte",
+      "sha256": "2f67477c5d63ccbebf5e5e3ba66c1995d2a47b0661fa19095da66f024b18b18e"
+    }
+  }
+}
