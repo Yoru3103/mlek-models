@@ -20,6 +20,7 @@ KWS+ASR references the same keyword and ASR binaries used by the standalone pres
 | `inference_runner` | [models/inference_runner](models/inference_runner/) |
 | `kws` | [models/kws](models/kws/) |
 | `kws_asr` | [models/kws_asr](models/kws_asr/) |
+| `minimind2_small` | [MiniMind2-Small ctx128 models and tokenizer](models/minimind2_small/) |
 | `noise_reduction` | [models/noise_reduction](models/noise_reduction/) |
 | `object_detection` | [models/object_detection](models/object_detection/) |
 | `pico_face` | [models/pico_face](models/pico_face/) |

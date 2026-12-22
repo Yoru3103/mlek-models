@@ -1,0 +1,4 @@
+*.pte binary
+*.bin binary
+*.json -text
+*.jinja -text
